@@ -1,0 +1,1 @@
+run_id,device,os,runtime_commit,game_id,game_version,render_scale,upscaler,fg_multiplier,cache_state,startup_ms,render_fps,output_fps,one_percent_low,gpu_ms,cpu_ms,peak_footprint_bytes,thermal_state,duration_s,crash_reason
