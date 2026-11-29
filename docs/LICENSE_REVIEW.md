@@ -1,0 +1,2 @@
+# License review
+Both upstream repositories report MIT. nxnative root LICENSE inspected; retain copyright and permission notice when importing. NX2Apple root text and all dependency notices pending. Tree includes Ryujinx, SPIRV-Cross, libvpx, lzham, flip and macnativegames; NX2Apple includes LibHac notice. Inventory exact revisions, licenses and redistribution obligations before import. Project license not yet selected; no upstream code imported.
