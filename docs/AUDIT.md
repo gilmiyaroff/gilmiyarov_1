@@ -1,0 +1,4 @@
+# Phase 0 audit — 2026-11-30
+Upstreams: https://github.com/LNPANDY/NX2Apple and https://github.com/seedds/nxnative. Both public, metadata reports MIT; dependency review pending. Tree object IDs observed: NX2Apple 7a4e952c4350f70d6c8a655580263b4941fe6371; nxnative 6436a0d3e0de46bc3ff0a7497c4f7e899a9d20a1. These are tree IDs, not verified commit IDs.
+Read nxnative dm/gfx/metal/mtl_backend.m (PSO creation), dm/gfx/msl/present.metal (presentation shader; points to nvn_mtl.m), dm/ios/tools/build_ipa.sh (embedded modules, offline shaders, XcodeGen, signing), LICENSE. Production renderer call path not yet verified. NX2Apple tree contains BuildSeedCache, SeenShadersProfile, ShaderLibraryReader, ShaderResources. Investigate before implementing duplicate caches.
+Next: pin commits; inspect nvn_mtl.m, host memory paths, MetalFX, pipeline archive and prefetch code; inventory third-party licenses and upstream issues. Do not import upstream code until license review.
