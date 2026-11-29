@@ -1,0 +1,13 @@
+*.ipa
+*.nsp
+*.xci
+*.nca
+*.img
+*.keys
+*.p12
+*.mobileprovision
+*.xcuserstate
+DerivedData/
+.env
+private-logs/
+.DS_Store
