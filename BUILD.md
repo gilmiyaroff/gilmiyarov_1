@@ -1,0 +1,2 @@
+# Build (not yet verified)
+Use MacBook Air M2 with compatible Xcode/iPadOS SDK, XcodeGen and Python 3. Verify versions against pinned upstream build scripts. Inspect dependency licenses before importing. Build unmodified upstream with authorized inputs and supported signing; install on registered iPad via Xcode. Record commit, SDK, signing entitlement availability and build log. Increased Memory Limit entitlement is not a guarantee of a fixed memory budget. No build or installation has been performed.
